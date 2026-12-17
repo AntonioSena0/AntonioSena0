@@ -20,6 +20,7 @@ Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto 
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?logo=springboot&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-%23FF6600.svg?logo=rabbitmq&logoColor=white)
 
 ### Frontend
 
@@ -32,10 +33,14 @@ Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?logo=redis&logoColor=white)
 
 ### Ferramentas
 
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-%232496ED.svg?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?logo=git&logoColor=white)
 
 ## Projetos
@@ -44,7 +49,7 @@ Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto 
 | --- | --- | --- |
 | **[Lumin](https://github.com/AntonioSena0/Lumin)** | Detecta objetos pela câmera e traduz para o idioma que você está aprendendo, com vocabulário, avatar e progresso. | Java · Spring · Flutter · Docker · RabbitMQ |
 | **[Orbit](https://github.com/AntonioSena0/Orbit)** | Lista de tarefas com back-end em Spring e interface em Next.js, executada em containers. | Java · Spring · TypeScript · Next.js · Docker |
-| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Gerenciador local de projetos com Docker: sobe, para e organiza containers do dia a dia. | Java · Docker |
+| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Gerenciador local de bancos PostgreSQL e MySQL com Docker: inicia, para, testa e mostra logs, com URLs JDBC prontas. | Java · Docker · PostgreSQL · MySQL · JDBC · Maven |
 | **[Glint](https://github.com/AntonioSena0/Glint)** | Rede social em Laravel e Blade: perfis, conexões e feed de atividades. | Laravel · Blade · JavaScript |
 | **[Software Architecture](https://github.com/AntonioSena0/software-architecture)** | Laboratório para praticar arquitetura de software: padrões e organização de projetos em Java e Spring. | Java · Spring · Docker |
 
@@ -85,6 +90,7 @@ I care about the fundamentals and the "why" behind things: I study programming a
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?logo=springboot&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-%23FF6600.svg?logo=rabbitmq&logoColor=white)
 
 ### Frontend
 
@@ -97,10 +103,14 @@ I care about the fundamentals and the "why" behind things: I study programming a
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?logo=redis&logoColor=white)
 
 ### Tools
 
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-%232496ED.svg?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?logo=git&logoColor=white)
 
 ## Projects
@@ -109,7 +119,7 @@ I care about the fundamentals and the "why" behind things: I study programming a
 | --- | --- | --- |
 | **[Lumin](https://github.com/AntonioSena0/Lumin)** | Detects objects through the camera and translates them into the language you are learning, with vocabulary, avatar and progress tracking. | Java · Spring · Flutter · Docker · RabbitMQ |
 | **[Orbit](https://github.com/AntonioSena0/Orbit)** | To-do list with a Spring back end and a Next.js interface, running in containers. | Java · Spring · TypeScript · Next.js · Docker |
-| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Local Docker project manager: start, stop and organize your day-to-day containers. | Java · Docker |
+| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Local PostgreSQL and MySQL database manager with Docker: start, stop, test and show logs, with ready-to-use JDBC URLs. | Java · Docker · PostgreSQL · MySQL · JDBC · Maven |
 | **[Glint](https://github.com/AntonioSena0/Glint)** | Social network in Laravel and Blade: profiles, connections and an activity feed. | Laravel · Blade · JavaScript |
 | **[Software Architecture](https://github.com/AntonioSena0/software-architecture)** | A lab for practicing software architecture: patterns and project organization in Java and Spring. | Java · Spring · Docker |
 
