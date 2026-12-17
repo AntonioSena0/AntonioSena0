@@ -1,0 +1,11 @@
+# Ignora tudo, exceto o README e assets de imagem
+*
+!*/
+!.gitignore
+!README.md
+!*.gif
+!*.png
+!*.jpg
+!*.jpeg
+!*.svg
+!*.webp
