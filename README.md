@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.gif" width="100%" alt="Header em pixel art: Antonio Sena ao centro, entre Aristóteles e Santo Tomás, em uma catedral com vitrais" />
+  <img src="header.gif" width="100%" alt="Header em pixel art: Antonio Sena ao centro, entre Aristóteles e Santo Tomás, na Grécia Antiga ao luar, com templo, mar e lua crescente" />
 </p>
 
 <details open>
@@ -7,9 +7,9 @@
 
 ## Sobre mim
 
-Olá, sou Antonio, estudante de Desenvolvimento de Sistemas na ETEC da Zona Leste e desenvolvedor com foco em back-end.
+Olá, sou Antonio, backend engineer com foco em Java e Spring Boot. Concluí o curso Técnico em Desenvolvimento de Sistemas na ETEC da Zona Leste e vou ingressar em Análise e Desenvolvimento de Sistemas na FATEC. Construo APIs e serviços com foco em qualidade técnica.
 
-Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto aprofundo meus conhecimentos em fundamentos da programação e engenharia de software para tomar decisões técnicas mais conscientes.
+Trabalho com Java, Spring Boot, Docker, PostgreSQL, Redis e RabbitMQ, e aprofundo meus conhecimentos em fundamentos da programação e engenharia de software para tomar decisões técnicas mais conscientes.
 
 > _"Framework muda, mas a lógica não."_
 
@@ -45,13 +45,51 @@ Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto 
 
 ## Projetos
 
-| Projeto | Sobre | Stack |
-| --- | --- | --- |
-| **[Lumin](https://github.com/AntonioSena0/Lumin)** | Detecta objetos pela câmera e traduz para o idioma que você está aprendendo, com vocabulário, avatar e progresso. | Java · Spring · Flutter · Docker · RabbitMQ |
-| **[Orbit](https://github.com/AntonioSena0/Orbit)** | Lista de tarefas com back-end em Spring e interface em Next.js, executada em containers. | Java · Spring · TypeScript · Next.js · Docker |
-| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Gerenciador local de bancos PostgreSQL e MySQL com Docker: inicia, para, testa e mostra logs, com URLs JDBC prontas. | Java · Docker · PostgreSQL · MySQL · JDBC · Maven |
-| **[Glint](https://github.com/AntonioSena0/Glint)** | Rede social em Laravel e Blade: perfis, conexões e feed de atividades. | Laravel · Blade · JavaScript |
-| **[Software Architecture](https://github.com/AntonioSena0/software-architecture)** | Laboratório para praticar arquitetura de software: padrões e organização de projetos em Java e Spring. | Java · Spring · Docker |
+<p align="center">
+  <a href="https://github.com/AntonioSena0/Lumin">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/lumin.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/lumin.svg">
+      <img src="projects/pt/light/lumin.svg" width="420" alt="Lumin — abrir repositório no GitHub">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AntonioSena0/software-architecture">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/software-architecture.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/software-architecture.svg">
+      <img src="projects/pt/light/software-architecture.svg" width="420" alt="Software Architecture — abrir repositório no GitHub">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AntonioSena0/DevUp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/devup.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/devup.svg">
+      <img src="projects/pt/light/devup.svg" width="420" alt="DevUp — abrir repositório no GitHub">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AntonioSena0/Orbit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/orbit.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/orbit.svg">
+      <img src="projects/pt/light/orbit.svg" width="420" alt="Orbit — abrir repositório no GitHub">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AntonioSena0/Glint">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/glint.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/glint.svg">
+      <img src="projects/pt/light/glint.svg" width="420" alt="Glint — abrir repositório no GitHub">
+    </picture>
+  </a>
+</p>
 
 ## Portfólio e currículo
 
@@ -77,9 +115,9 @@ Desenvolvo projetos utilizando Java, Spring Boot e outras tecnologias, enquanto 
 
 ## About me
 
-Hello, I'm Antonio. I'm a back-end developer focused on Java and Spring Boot. I study Systems Development at ETEC da Zona Leste and build projects based on everything I learn, both inside and outside the classroom.
+Hello, I'm Antonio. I'm a backend engineer focused on Java and Spring Boot. I completed the Systems Development Technician program at ETEC da Zona Leste, and I am starting Analysis and Development of Systems at FATEC. I build APIs and services based on everything I learn, both inside and outside the classroom.
 
-I care about the fundamentals and the "why" behind things: I study programming and software engineering to make more informed technical decisions.
+I work with Java, Spring Boot, Docker, PostgreSQL, Redis and RabbitMQ, and I care about the fundamentals and the "why" behind things: I study programming and software engineering to make more informed technical decisions.
 
 > _"Frameworks change, but logic doesn't."_
 
@@ -115,13 +153,51 @@ I care about the fundamentals and the "why" behind things: I study programming a
 
 ## Projects
 
-| Project | About | Stack |
-| --- | --- | --- |
-| **[Lumin](https://github.com/AntonioSena0/Lumin)** | Detects objects through the camera and translates them into the language you are learning, with vocabulary, avatar and progress tracking. | Java · Spring · Flutter · Docker · RabbitMQ |
-| **[Orbit](https://github.com/AntonioSena0/Orbit)** | To-do list with a Spring back end and a Next.js interface, running in containers. | Java · Spring · TypeScript · Next.js · Docker |
-| **[DevUp](https://github.com/AntonioSena0/DevUp)** | Local PostgreSQL and MySQL database manager with Docker: start, stop, test and show logs, with ready-to-use JDBC URLs. | Java · Docker · PostgreSQL · MySQL · JDBC · Maven |
-| **[Glint](https://github.com/AntonioSena0/Glint)** | Social network in Laravel and Blade: profiles, connections and an activity feed. | Laravel · Blade · JavaScript |
-| **[Software Architecture](https://github.com/AntonioSena0/software-architecture)** | A lab for practicing software architecture: patterns and project organization in Java and Spring. | Java · Spring · Docker |
+<p align="center">
+  <a href="https://github.com/AntonioSena0/Lumin">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/lumin.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/en/light/lumin.svg">
+      <img src="projects/en/light/lumin.svg" width="420" alt="Lumin — open repository on GitHub">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AntonioSena0/software-architecture">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/software-architecture.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/en/light/software-architecture.svg">
+      <img src="projects/en/light/software-architecture.svg" width="420" alt="Software Architecture — open repository on GitHub">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AntonioSena0/DevUp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/devup.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/en/light/devup.svg">
+      <img src="projects/en/light/devup.svg" width="420" alt="DevUp — open repository on GitHub">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AntonioSena0/Orbit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/orbit.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/en/light/orbit.svg">
+      <img src="projects/en/light/orbit.svg" width="420" alt="Orbit — open repository on GitHub">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AntonioSena0/Glint">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/glint.svg">
+      <source media="(prefers-color-scheme: light)" srcset="projects/en/light/glint.svg">
+      <img src="projects/en/light/glint.svg" width="420" alt="Glint — open repository on GitHub">
+    </picture>
+  </a>
+</p>
 
 ## Portfolio and résumé
 
