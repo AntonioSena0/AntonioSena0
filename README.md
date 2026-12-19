@@ -50,15 +50,14 @@ Trabalho com Java, Spring Boot, Docker, PostgreSQL, Redis e RabbitMQ, e aprofund
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/lumin.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/lumin.svg">
-      <img src="projects/pt/light/lumin.svg" width="420" alt="Lumin — abrir repositório no GitHub">
+      <img src="projects/pt/light/lumin.svg" width="400" alt="Lumin — abrir repositório no GitHub">
     </picture>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AntonioSena0/software-architecture">
+&nbsp;&nbsp;<a href="https://github.com/AntonioSena0/software-architecture">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/software-architecture.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/software-architecture.svg">
-      <img src="projects/pt/light/software-architecture.svg" width="420" alt="Software Architecture — abrir repositório no GitHub">
+      <img src="projects/pt/light/software-architecture.svg" width="400" alt="Software Architecture — abrir repositório no GitHub">
     </picture>
   </a>
 </p>
@@ -68,15 +67,14 @@ Trabalho com Java, Spring Boot, Docker, PostgreSQL, Redis e RabbitMQ, e aprofund
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/devup.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/devup.svg">
-      <img src="projects/pt/light/devup.svg" width="420" alt="DevUp — abrir repositório no GitHub">
+      <img src="projects/pt/light/devup.svg" width="400" alt="DevUp — abrir repositório no GitHub">
     </picture>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AntonioSena0/Orbit">
+&nbsp;&nbsp;<a href="https://github.com/AntonioSena0/Orbit">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/orbit.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/orbit.svg">
-      <img src="projects/pt/light/orbit.svg" width="420" alt="Orbit — abrir repositório no GitHub">
+      <img src="projects/pt/light/orbit.svg" width="400" alt="Orbit — abrir repositório no GitHub">
     </picture>
   </a>
 </p>
@@ -86,7 +84,7 @@ Trabalho com Java, Spring Boot, Docker, PostgreSQL, Redis e RabbitMQ, e aprofund
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/pt/dark/glint.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/pt/light/glint.svg">
-      <img src="projects/pt/light/glint.svg" width="420" alt="Glint — abrir repositório no GitHub">
+      <img src="projects/pt/light/glint.svg" width="400" alt="Glint — abrir repositório no GitHub">
     </picture>
   </a>
 </p>
@@ -158,15 +156,14 @@ I work with Java, Spring Boot, Docker, PostgreSQL, Redis and RabbitMQ, and I car
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/lumin.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/en/light/lumin.svg">
-      <img src="projects/en/light/lumin.svg" width="420" alt="Lumin — open repository on GitHub">
+      <img src="projects/en/light/lumin.svg" width="400" alt="Lumin — open repository on GitHub">
     </picture>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AntonioSena0/software-architecture">
+&nbsp;&nbsp;<a href="https://github.com/AntonioSena0/software-architecture">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/software-architecture.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/en/light/software-architecture.svg">
-      <img src="projects/en/light/software-architecture.svg" width="420" alt="Software Architecture — open repository on GitHub">
+      <img src="projects/en/light/software-architecture.svg" width="400" alt="Software Architecture — open repository on GitHub">
     </picture>
   </a>
 </p>
@@ -176,15 +173,14 @@ I work with Java, Spring Boot, Docker, PostgreSQL, Redis and RabbitMQ, and I car
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/devup.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/en/light/devup.svg">
-      <img src="projects/en/light/devup.svg" width="420" alt="DevUp — open repository on GitHub">
+      <img src="projects/en/light/devup.svg" width="400" alt="DevUp — open repository on GitHub">
     </picture>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AntonioSena0/Orbit">
+&nbsp;&nbsp;<a href="https://github.com/AntonioSena0/Orbit">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/orbit.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/en/light/orbit.svg">
-      <img src="projects/en/light/orbit.svg" width="420" alt="Orbit — open repository on GitHub">
+      <img src="projects/en/light/orbit.svg" width="400" alt="Orbit — open repository on GitHub">
     </picture>
   </a>
 </p>
@@ -194,7 +190,7 @@ I work with Java, Spring Boot, Docker, PostgreSQL, Redis and RabbitMQ, and I car
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="projects/en/dark/glint.svg">
       <source media="(prefers-color-scheme: light)" srcset="projects/en/light/glint.svg">
-      <img src="projects/en/light/glint.svg" width="420" alt="Glint — open repository on GitHub">
+      <img src="projects/en/light/glint.svg" width="400" alt="Glint — open repository on GitHub">
     </picture>
   </a>
 </p>

@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="174" viewBox="0 0 420 174" role="img" aria-label="Software Architecture — View repository">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="144" viewBox="0 0 400 144" role="img" aria-label="Software Architecture — View repository">
   <title>Software Architecture — View repository</title>
-  <rect x="0.5" y="0.5" width="419" height="173" rx="14" fill="#0b0b0c" stroke="#27272b"/>
-  <line x1="26" y1="30" x2="48" y2="30" stroke="#d6c7a1" stroke-width="2" stroke-linecap="round"/>
-  <text x="26" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#f4f4f4">Software Architecture</text>
-  <text x="26" y="86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a2a2a8">Software architecture lab: compares layered, Clean, Hexagonal</text>
-  <text x="26" y="104" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a2a2a8">and modular monolith architectures, with DDD, events,</text>
-  <text x="26" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a2a2a8">CQRS/Event Sourcing and stateless APIs.</text>
-  <text x="26" y="154" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2" fill="#f4f4f4">View repository</text>
-  <path d="M129.0 150 h13 M137.0 146 l5 4 l-5 4" fill="none" stroke="#f4f4f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0.5" y="0.5" width="399" height="143" rx="13" fill="#0b0b0c" stroke="#27272b"/>
+  <line x1="22" y1="24" x2="42" y2="24" stroke="#d6c7a1" stroke-width="2" stroke-linecap="round"/>
+  <text x="22" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#f4f4f4">Software Architecture</text>
+  <text x="22" y="74" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#a2a2a8">Software architecture lab: compares layered, Clean,</text>
+  <text x="22" y="90" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#a2a2a8">Hexagonal and modular monolith architectures, with DDD,</text>
+  <text x="22" y="106" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#a2a2a8">events, CQRS/Event Sourcing and stateless APIs.</text>
+  <text x="22" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2" fill="#f4f4f4">View repository</text>
+  <path d="M113.0 126 h13 M121.0 122 l5 4 l-5 4" fill="none" stroke="#f4f4f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
